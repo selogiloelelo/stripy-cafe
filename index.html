@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Stripy's Cafe | Great Food, Coffee & Good Company</title>
+
+  <meta
+    name="description"
+    content="Visit Stripy's Cafe for delicious food, freshly brewed coffee and delightful treats. Enjoy a warm and welcoming cafe experience."
+  >
+
+  <link rel="icon" type="image/jpeg" href="stripy.png">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="stylesheet" href="demo-website.css">
+
+</head>
+  <body>
+
+<!-- LOADING SCREEN -->
+
+<div class="loading-screen" id="loadingScreen">
+
+  <div class="loading-content">
+
+    <h1>STRIPY'S CAFE</h1>
+
+    <p>BREWING SOMETHING SPECIAL...</p>
+
+    <div class="loading-spinner"></div>
+
+  </div>
+
+</div>
+    
+<header class="header">
+  <div class="header-content">
+
+    <div class="brand">
+      <h1 class="logo">STRIPY'S</h1>
+      <span class="brand-subtitle">CAFE</span>
+    </div>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <button class="nav-menu-button" id="openMenuNav">Menu</button>
+      <a href="#visit">Visit Us</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+  <div class="hero-content">
+
+    <p class="hero-tagline">GOOD FOOD · GREAT MOMENTS</p>
+
+    <h1>
+      A little moment.<br>
+      <span>A lot of flavour.</span>
+    </h1>
+
+    <p class="hero-description">
+      Food, coffee and moments worth enjoying.
+      Take a seat, slow down, and let us make your day a little sweeter.
+    </p>
+
+    <button class="menu-button" id="openMenu">
+      EXPLORE OUR MENU
+    </button>
+
+  </div>
+
+  <div class="hero-bottom">
+    <p>Freshly prepared. Made with love.</p>
+  </div>
+
+</section>
+
+
+<!-- FEATURED MENU SECTION -->
+
+<section class="featured-menu">
+
+  <div class="featured-heading">
+    <p>MADE FRESH, MADE WITH LOVE</p>
+    <h2>OUR FAVOURITES</h2>
+    <span>A little something for every craving.</span>
+  </div>
+
+  <div class="featured-container">
+
+    <article class="featured-card">
+      <img src=" scp/breakfast.png" alt="Full English breakfast">
+      <div class="featured-info">
+        <h3>Full English Breakfast</h3>
+        <p>A delicious breakfast to start your day.</p>
+        <span>R65.00</span>
+      </div>
+    </article>
+
+    <article class="featured-card">
+      <img src="scp/burger.png" alt="Beef burger and fries">
+      <div class="featured-info">
+        <h3>Beef Burger & Fries</h3>
+        <p>A satisfying classic made with love.</p>
+        <span>R75.00</span>
+      </div>
+    </article>
+
+    <article class="featured-card">
+      <img src="scp/cheesecake.png" alt="Slice of cheesecake">
+      <div class="featured-info">
+        <h3>Cheesecake</h3>
+        <p>A little sweetness for your day.</p>
+        <span>R25.00</span>
+      </div>
+    </article>
+
+    <article class="featured-card">
+      <img src="scp/latte.png" alt="Freshly prepared latte">
+      <div class="featured-info">
+        <h3>Latte</h3>
+        <p>Smooth, creamy and comforting.</p>
+        <span>R30.00</span>
+      </div>
+    </article>
+
+  </div>
+
+  <button class="featured-menu-button" id="featuredMenuButton">
+    VIEW FULL MENU
+  </button>
+
+</section>
+
+
+      <!-- ABOUT US SECTION -->
+
+<section id="about" class="about-section">
+
+  <div class="slideshow-image image-one"></div>
+  <div class="slideshow-image image-two"></div>
+
+  <div class="about-content">
+
+    <div class="about-description">
+
+      <h1>A LITTLE ABOUT US</h1>
+
+      <p>
+        At Stripy's Cafe, we believe that every moment deserves
+        something special. From freshly prepared meals to your
+        favourite beverages, everything is made with love.
+
+        Whether you're meeting friends, taking a break or simply
+        treating yourself, there's always a place for you here.
+      </p>
+
+      <h3>Good food. Great moments. Beautiful memories.</h3>
+
+        
+          <div class="round-badge" >
+            <p>Good food. Great moments. Beautiful memories</p>    
+          </div>
+    </div>
+      </div>
+</section>
+
+
+
+<!-- CAFE GALLERY -->
+
+<section class="cafe-gallery">
+
+  <div class="gallery-heading">
+    <p>A GLIMPSE INTO OUR WORLD</p>
+    <h2>THE CAFE EXPERIENCE</h2>
+    <span>Good food, warm spaces and moments worth sharing.</span>
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item gallery-large">
+      <img src="scp/cafe-interior.png" alt="Warm and welcoming cafe interior">
+    </div>
+
+    <div class="gallery-item">
+      <img src="scp/coffee-gallery.png" alt="Freshly prepared coffee">
+    </div>
+
+    <div class="gallery-item">
+      <img src="scp/pastries.png" alt="Freshly baked pastries">
+    </div>
+
+    <div class="gallery-item">
+      <img src="scp/dessert-gallery.png" alt="Delicious cafe desserts">
+    </div>
+
+    <div class="gallery-item">
+      <img src="scp/cafe-food.png" alt="Freshly prepared cafe food">
+    </div>
+
+  </div>
+
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+  <button class="lightbox-close" id="lightboxClose">
+    &times;
+  </button>
+
+  <button class="lightbox-prev" id="lightboxPrev">
+    &#10094;
+  </button>
+
+  <img src="" alt="Enlarged cafe photograph" id="lightboxImage">
+
+  <button class="lightbox-next" id="lightboxNext">
+    &#10095;
+  </button>
+
+</div>
+
+<!-- CALL TO ACTION SECTION -->
+
+<section class="cafe-cta">
+
+  <div class="cta-content">
+
+    <p class="cta-tagline">A LITTLE MOMENT FOR YOURSELF</p>
+
+    <h2>GOOD FOOD. GREAT COMPANY.</h2>
+
+    <p>
+      Whether it's your morning coffee, a delicious meal
+      or a sweet treat, we'd love to make your day special.
+    </p>
+
+    <div class="cta-buttons">
+      <button class="cta-menu-button" id="ctaMenuButton">
+        EXPLORE OUR MENU
+      </button>
+
+      <a href="#visit" class="cta-visit-button">
+        FIND US
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CUSTOMER REVIEWS SECTION -->
+
+<section class="reviews-section">
+
+  <div class="reviews-heading">
+    <p>A LITTLE LOVE FROM OUR CUSTOMERS</p>
+    <h2>HAPPY MOMENTS, HAPPY CUSTOMERS</h2>
+    <span>Here's what our visitors might say about their experience.</span>
+  </div>
+
+  <div class="reviews-container">
+
+    <article class="review-card">
+      <div class="review-stars">★★★★★</div>
+
+      <p class="review-text">
+        "Such a lovely place to relax! The coffee was delicious
+        and the atmosphere was warm and welcoming."
+      </p>
+
+      <h3>Sarah M.</h3>
+      <span>Sample customer review</span>
+    </article>
+
+    <article class="review-card">
+      <div class="review-stars">★★★★★</div>
+
+      <p class="review-text">
+        "The food was fresh and absolutely delicious.
+        I especially loved the breakfast. I'll definitely be back!"
+      </p>
+
+      <h3>Thabo K.</h3>
+      <span>Sample customer review</span>
+    </article>
+
+    <article class="review-card">
+      <div class="review-stars">★★★★★</div>
+
+      <p class="review-text">
+        "Beautiful atmosphere, friendly service and amazing desserts.
+        A perfect little café for catching up with friends."
+      </p>
+
+      <h3>Amara L.</h3>
+      <span>Sample customer review</span>
+    </article>
+
+  </div>
+
+<!-- LEAVE A REVIEW FORM -->
+
+<div class="review-form-container">
+
+  <h3>SHARE YOUR EXPERIENCE</h3>
+
+  <p>We'd love to hear what you think!</p>
+
+  <form id="reviewForm">
+
+    <label for="reviewName">Your Name</label>
+    <input type="text" id="reviewName" placeholder="Your name" required>
+
+    <label for="reviewRating">Your Rating</label>
+
+    <select id="reviewRating" required>
+      <option value="">Select your rating</option>
+      <option value="5">★★★★★ - Excellent</option>
+      <option value="4">★★★★ - Very good</option>
+      <option value="3">★★★ - Good</option>
+      <option value="2">★★ - Fair</option>
+      <option value="1">★ - Poor</option>
+    </select>
+
+    <label for="reviewText">Your Review</label>
+    
+    <textarea
+      id="reviewText"
+      placeholder="Write your review..."
+      rows="5"
+      required
+    ></textarea>
+
+    <button type="submit">SUBMIT REVIEW</button>
+
+  </form>
+
+  <p id="reviewMessage"></p>
+
+</div>
+
+</section>
+
+<!-- NEWSLETTER SECTION -->
+
+<section class="newsletter-section">
+
+  <div class="newsletter-content">
+
+    <p class="newsletter-tagline">A LITTLE SOMETHING SPECIAL</p>
+
+    <h2>STAY IN THE LOOP</h2>
+
+    <p>
+      Be the first to hear about our latest treats,
+      special offers and little café moments.
+    </p>
+
+    <form class="newsletter-form" id="newsletterForm">
+
+      <input
+        type="email"
+        id="newsletterEmail"
+        placeholder="Enter your email address"
+        required
+      >
+
+      <button type="submit">
+        SUBSCRIBE
+      </button>
+
+    </form>
+
+    <small>Good things, delivered straight to your inbox.</small>
+
+    <p id="newsletterMessage" class="newsletter-message"></p>
+
+  </div>
+
+</section>
+
+<!-- VISIT US SECTION -->
+
+<section id="visit" class="visit-us">
+
+  <div class="visit-heading">
+    <p>WE WOULD LOVE TO SEE YOU</p>
+    <h2>COME ON IN</h2>
+    <span>Your table is waiting.</span>
+  </div>
+
+  <div class="visit-container">
+
+    <div class="visit-card">
+      <div class="visit-icon">⌖</div>
+      <h3>FIND US</h3>
+      <p>156 Stripe Ave</p>
+      <p>Stripy country</p>
+    </div>
+
+    <div class="visit-card">
+      <div class="visit-icon">◷</div>
+      <h3>OPENING HOURS</h3>
+      <p>Monday – Sunday</p>
+      <p>9:00 AM – 6:00 PM</p>
+    </div>
+
+    <div class="visit-card">
+      <div class="visit-icon">✉</div>
+      <h3>GET IN TOUCH</h3>
+      <a href="mailto:stripyscafe@gmail.com">
+        stripyscafe@gmail.com
+      </a>
+      <a href="https://wa.me/27895689543">
+        WhatsApp Us
+      </a>
+    </div>
+
+  </div>
+
+<div class="map-container">
+
+  <iframe
+    src="https://www.google.com/maps?q=Church+Square,+Pretoria,+South+Africa&output=embed"
+    width="100%"
+    height="350"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Sample Stripy's Cafe location in Pretoria">
+  </iframe>
+
+  <p class="map-caption">
+    Sample location for demonstration purposes.
+  </p>
+
+</div>
+
+  <div class="visit-message">
+    <p>Good food, warm company and a little time for yourself.</p>
+  </div>
+
+</section>
+
+    
+  
+
+  
+
+
+
+
+
+
+
+      <!----------------------menu----------------------->
+      
+<div class="menu-overlay" id="menuOverlay">
+  <div class="menu-popup">
+
+    <button class="close-menu" id="closeMenu">&times;</button>
+
+    <section id="menu" class="menu-page">
+
+      <div class="menu-header">
+        <h1>WHAT'S ON OUR MENU?</h1>
+      </div>
+
+      <div class="menu-list">
+
+        <article class="card">
+  <h3>Breakfast</h3>
+
+  <ul>
+    <li>
+      <div class="menu-item-info">
+        <strong>Buttered Bread</strong>
+        <small>Freshly toasted bread with creamy butter.</small>
+      </div>
+      <span>R20.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Egg Toast</strong>
+        <small>Golden toast topped with perfectly cooked eggs.</small>
+      </div>
+      <span>R35.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Full English Breakfast</strong>
+        <small>A hearty breakfast with all your favourites.</small>
+      </div>
+      <span>R75.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Pancakes</strong>
+        <small>Soft, fluffy pancakes served with sweet toppings.</small>
+      </div>
+      <span>R45.00</span>
+    </li>
+  </ul>
+</article>
+
+        <article class="card">
+  <h3>Lunch</h3>
+
+  <img src="scp/cafe-food.png"
+       alt="Delicious café lunch"
+       class="menu-card-image">
+
+  <ul>
+    <li>
+      <div class="menu-item-info">
+        <strong>Pepper Steak Pie</strong>
+        <small>A golden, flaky pastry filled with tender pepper steak.</small>
+      </div>
+      <span>R45.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Steak & Kidney Pie</strong>
+        <small>A classic pastry filled with savoury steak and kidney.</small>
+      </div>
+      <span>R45.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Beef Burger & Fries</strong>
+        <small>A juicy beef patty served with crispy golden fries.</small>
+      </div>
+      <span>R85.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Chicken Burger & Fries</strong>
+        <small>A delicious chicken burger served with crispy fries.</small>
+      </div>
+      <span>R75.00</span>
+    </li>
+  </ul>
+</article>
+
+          <article class="card">
+  <h3>Desserts</h3>
+
+  <img src="scp/dessert-gallery.png"
+       alt="A selection of freshly prepared café desserts"
+       class="menu-card-image">
+
+  <ul>
+    <li>
+      <div class="menu-item-info">
+        <strong>Muffins</strong>
+        <small>Soft, freshly baked muffins with a delicious flavour.</small>
+      </div>
+      <span>R15.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Cheesecake</strong>
+        <small>Creamy cheesecake with a buttery biscuit base.</small>
+      </div>
+      <span>R25.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Macarons</strong>
+        <small>Delicate, colourful French almond treats.</small>
+      </div>
+      <span>R10.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Brownies</strong>
+        <small>Rich, fudgy chocolate brownies.</small>
+      </div>
+      <span>R25.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Banana Cake</strong>
+        <small>Moist, homemade cake with a sweet banana flavour.</small>
+      </div>
+      <span>R15.00</span>
+    </li>
+  </ul>
+</article>
+        <article class="card">
+  <h3>Hot Beverages</h3>
+
+  <img src="scp/coffee-gallery.png"
+       alt="Freshly brewed café coffee"
+       class="menu-card-image">
+
+  <ul>
+    <li>
+      <div class="menu-item-info">
+        <strong>Latte</strong>
+        <small>Smooth espresso blended with steamed milk.</small>
+      </div>
+      <span>R35.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Rooibos Tea</strong>
+        <small>A comforting cup of South African rooibos tea.</small>
+      </div>
+      <span>R20.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Cappuccino</strong>
+        <small>Rich espresso topped with steamed milk and foam.</small>
+      </div>
+      <span>R32.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Espresso</strong>
+        <small>A bold, concentrated shot of freshly brewed coffee.</small>
+      </div>
+      <span>R22.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Americano</strong>
+        <small>Espresso softened with hot water.</small>
+      </div>
+      <span>R28.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Hot Chocolate</strong>
+        <small>Warm, creamy chocolate for a little indulgence.</small>
+      </div>
+      <span>R35.00</span>
+    </li>
+  </ul>
+</article>
+
+        <article class="card">
+  <h3>Cold Beverages</h3>
+
+  <ul>
+    <li>
+      <div class="menu-item-info">
+        <strong>Iced Tea</strong>
+        <small>Refreshing chilled tea served over ice.</small>
+      </div>
+      <span>R25.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Iced Latte</strong>
+        <small>Espresso and cold milk served over ice.</small>
+      </div>
+      <span>R38.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Chocolate Milkshake</strong>
+        <small>A rich, creamy chocolate treat served cold.</small>
+      </div>
+      <span>R40.00</span>
+    </li>
+
+    <li>
+      <div class="menu-item-info">
+        <strong>Strawberry Milkshake</strong>
+        <small>A smooth, creamy milkshake with sweet strawberry flavour.</small>
+      </div>
+      <span>R40.00</span>
+    </li>
+  </ul>
+</article>
+      </div>
+
+    <div class="menu-note">
+      <p>Prices are subject to change without notice.</p>
+      <p>Please inform our staff about any food allergies or dietary requirements.</p>
+    </div>
+
+    </section>
+  </div>
+</div>
+
+
+
+    </main>
+
+    
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h2>STRIPY'S <span>CAFE</span></h2>
+      <p>
+        Good food, great coffee and beautiful moments.
+        Your little corner of comfort.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Explore</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#visit">Visit Us</a>
+    </div>
+
+    <div class="footer-hours">
+      <h3>Opening Hours</h3>
+      <p>Monday – Friday: 8am – 6pm</p>
+      <p>Saturday: 9am – 5pm</p>
+      <p>Sunday: 9am – 3pm</p>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get in Touch</h3>
+      <p>Email: hello@stripyscafe.co.za</p>
+      <p>Phone: 000 000 0000</p>
+
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Stripy's Cafe. All rights reserved.</p>
+    <p>Made with love, coffee and a little sweetness.</p>
+  </div>
+</footer>
+
+    <script src="demo-website.js"></script>
+
+    <!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop" title="Back to top">
+  ↑
+</button>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+  href="https://wa.me/27000000000"
+  class="whatsapp-float"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with us on WhatsApp"
+>
+  ☎
+  <span>Chat with us</span>
+</a>
+
+  </body>
+</html>
